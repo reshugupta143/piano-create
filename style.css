@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+html, body {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+#main{
+    height: 400px;
+    width: 900px;
+    border: none;
+    box-shadow: 10px 10px 30px rgba(0,0,0,0.2);
+    position: relative;
+
+}
+.box{
+   height: 100%;
+    width: 900px;
+    background-color: black;
+    
+  border-radius: 5px;
+    
+}
+
+.box .pianokey{
+    height: 80%;
+    width: 900px;
+    background-color: black;
+    position: absolute;
+    top: 20%;
+    border-radius: 8px;
+
+    display: flex;
+
+}
+.pianokey .white:active{
+    scale: 0.99;
+    cursor: pointer;
+}
+.pianokey .black:active{
+    scale: 0.99;
+    cursor: pointer;
+}
+.white{
+    background-color: white;
+    border: 1px solid black;
+    height: 100%;
+    width: 80px;
+    position: relative;
+     border-radius: 6px;
+}
+
+.black {
+    height: 200px;
+    width: 40px;
+    margin: 0 -22px 0 -22px;
+    background-color:black;
+    border-radius: 0 0 6px 6px;
+    z-index: 2;;  
+    
+}
